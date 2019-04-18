@@ -1,1 +1,2 @@
-Provide link to TAC Technical Report here: https://docs.google.com/document/d/1h58sPF2zXMywDIHStJZNhf0nDYICEfXFcs0WmYeziIk/edit
+Provide link to TAC Technical Report here: 
+https://drive.google.com/drive/folders/1kwP0mnjph1kUVFXeOcbE_QK9je8O0Twd
